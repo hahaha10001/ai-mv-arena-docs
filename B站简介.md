@@ -10,7 +10,7 @@
 一支全程序化生成的 MV。没有实拍，没有图生图，每一帧都是代码算出来的。
 
 这是「MV Arena」：同一首歌，交给不同的 AI，各做一支 MV。不比输赢，只看看它们各自怎么理解这首歌。
-全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena
+全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena-docs
 这个号只放 MV Arena 的片子；我主号在这里，内容更杂，欢迎顺手关注：hahaha10001
 https://space.bilibili.com/1364832819
 
@@ -37,7 +37,7 @@ https://space.bilibili.com/1364832819
 一支全程序化生成的 MV。没有实拍，没有图生图，每一帧都是代码算出来的。
 
 这是「MV Arena」：同一首歌，交给不同的 AI，各做一支 MV。
-全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena
+全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena-docs
 这个号只放 MV Arena 的片子；我主号在这里，内容更杂，欢迎顺手关注：hahaha10001
 https://space.bilibili.com/1364832819
 
@@ -64,7 +64,7 @@ NAMAS 是 नमस्，礼敬、鞠躬——namaste 删掉 "te（你）" 之�
 一支全程序化生成的 MV。没有实拍，没有图生图，每一帧都是代码算出来的。
 
 这是「MV Arena」：同一首歌，交给不同的 AI，各做一支 MV。
-全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena
+全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena-docs
 这个号只放 MV Arena 的片子；我主号在这里，内容更杂，欢迎顺手关注：hahaha10001
 https://space.bilibili.com/1364832819
 
@@ -87,7 +87,7 @@ https://space.bilibili.com/1364832819
 一支全程序化生成的 MV。没有实拍，没有图生图，每一帧都是代码算出来的。
 
 这是「MV Arena」：同一首歌，交给不同的 AI，各做一支 MV。
-全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena
+全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena-docs
 这个号只放 MV Arena 的片子；我主号在这里，内容更杂，欢迎顺手关注：hahaha10001
 https://space.bilibili.com/1364832819
 
@@ -110,7 +110,7 @@ English 那句 "BUT MY STORY IS FAR FROM OVER" 被排成跨页的跨行大字，
 一支全程序化生成的 MV。没有实拍，没有图生图，每一帧都是代码算出来的。
 
 这是「MV Arena」：同一首歌，交给不同的 AI，各做一支 MV。
-全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena
+全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena-docs
 这个号只放 MV Arena 的片子；我主号在这里，内容更杂，欢迎顺手关注：hahaha10001
 https://space.bilibili.com/1364832819
 
@@ -133,7 +133,7 @@ https://space.bilibili.com/1364832819
 一支全程序化生成的 MV。没有实拍，没有图生图，每一帧都是代码算出来的。
 
 这是「MV Arena」：同一首歌，交给不同的 AI，各做一支 MV。
-全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena
+全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena-docs
 这个号只放 MV Arena 的片子；我主号在这里，内容更杂，欢迎顺手关注：hahaha10001
 https://space.bilibili.com/1364832819
 
@@ -156,7 +156,7 @@ https://space.bilibili.com/1364832819
 一支全程序化生成的 MV。没有实拍，没有图生图，每一帧都是代码算出来的。
 
 这是「MV Arena」：同一首歌，交给不同的 AI，各做一支 MV。
-全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena
+全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena-docs
 这个号只放 MV Arena 的片子；我主号在这里，内容更杂，欢迎顺手关注：hahaha10001
 https://space.bilibili.com/1364832819
 
@@ -181,7 +181,7 @@ https://space.bilibili.com/1364832819
 一支全程序化生成的 MV。没有实拍，没有图生图，没有使用任何官方图像、角色形象或下载素材。
 
 这是「MV Arena」：同一首歌，交给不同的 AI，各做一支 MV。
-全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena
+全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena-docs
 这个号只放 MV Arena 的片子；我主号在这里，内容更杂，欢迎顺手关注：hahaha10001
 https://space.bilibili.com/1364832819
 
@@ -206,7 +206,7 @@ https://space.bilibili.com/1364832819
 一支全程序化生成的 MV。没有实拍，没有图生图，每一帧都是代码算出来的。
 
 这是「MV Arena」：同一首歌，交给不同的 AI，各做一支 MV。
-全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena
+全部工程源码与流程：https://github.com/hahaha10001/ai-mv-arena-docs
 这个号只放 MV Arena 的片子；我主号在这里，内容更杂，欢迎顺手关注：hahaha10001
 https://space.bilibili.com/1364832819
 
