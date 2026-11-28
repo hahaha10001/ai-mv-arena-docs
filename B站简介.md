@@ -225,17 +225,19 @@ https://space.bilibili.com/1364832819
 
 ## 附：标题与标签
 
-| 歌 | 标题建议 |
+统一格式：`【MV Arena】艺人 - 歌名 MV (模型)`
+
+| 歌 | 标题 |
 |---|---|
-| Cyber Beast | `AI 做的 MV｜花墙《Cyber Beast》全程代码渲染，没有一帧实拍` |
-| NAMAS | `向不在场的神明鞠躬｜花墙《NAMAS》全程序化 MV` |
-| 劣质子弹 | `一台还在运转的机器｜花墙《劣质子弹》全程序化 MV` |
-| 千尺焰 | `做成一本印刷品｜花墙《千尺焰》全程序化 MV` |
-| Magician! | `一块发光的方块和一扇更远的门｜《Magician!》AI MV` |
-| アイロニカルユートピア | `房间套房间，画框套画框｜《アイロニカルユートピア》AI MV` |
-| Turn It Up | `苹果、被切开的心、逃出去｜《Turn It Up》全程序化 MV` |
-| ファタール | `光投出的影子走上舞台｜《ファタール》AI MV` |
-| world.execute(me); | `一台没有尽头的机器｜《world.execute(me);》AI MV` |
+| Cyber Beast | `【MV Arena】花墙FancyWall - Cyber Beast MV (DeepSeekV4.1Flash1017)` |
+| NAMAS | `【MV Arena】花墙FancyWall - NAMAS MV (DeepSeekV4.1Flash1017)` |
+| 劣质子弹 | `【MV Arena】花墙FancyWall - 劣质子弹 MV (DeepSeekV4.1Flash1017)` |
+| 千尺焰 | `【MV Arena】花墙FancyWall - 千尺焰 MV (DeepSeekV4.1Flash1017)` |
+| Magician! | `【MV Arena】花墙FancyWall - Magician! MV (deepseek-flash)` |
+| アイロニカルユートピア | `【MV Arena】Fty feat. v flower、可不 - アイロニカルユートピア MV (DeepSeek)` |
+| Turn It Up | `【MV Arena】Turn It Up MV (Qoder)`（艺人待补） |
+| ファタール | `【MV Arena】GEMN - ファタール - Fatal MV (DeepSeekV4.1Flash1017)` |
+| world.execute(me); | `【MV Arena】world.execute(me); MV (Claude/sonnet5.5)` |
 
 通用标签：
 
