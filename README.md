@@ -12,28 +12,6 @@
 
 不评冠军。只看同一首歌被理解成什么。
 
-## 作品
-
-- Cyber Beast · 花墙 FancyWall — DeepSeek V4.1 Flash — 1080p60 / 3:29
-- NAMAS · 花墙 FancyWall — DeepSeek V4.1 Flash — 1080p165 / 3:55
-- 劣质子弹 · 花墙 FancyWall — DeepSeek V4.1 Flash — 1080p165 / 4:07
-- 千尺焰 · 花墙 FancyWall — DeepSeek V4.1 Flash — 1080p165 / 4:45
-- Magician! · 花墙 FancyWall — deepseek-flash — 720p60 / 4:00
-- アイロニカルユートピア · Fty feat. v flower、可不 — DeepSeek — 720p60 / 3:05
-- Turn It Up — Qoder — 1080p60 / 3:18
-- ファタール - Fatal · GEMN — DeepSeek V4.1 Flash — 720p60 / 3:39
-- world.execute(me); — Claude (sonnet5.5) — 1080p60 / 3:32
-
-![Cyber Beast](stills/01-cyber-beast.jpg)
-![NAMAS](stills/02-namas.jpg)
-![劣质子弹](stills/03-inferior-bullet.jpg)
-![千尺焰](stills/04-qian-chi-yan.jpg)
-![Magician!](stills/05-magician.jpg)
-![アイロニカルユートピア](stills/06-ironical-utopia.jpg)
-![Turn It Up](stills/07-turn-it-up.jpg)
-![ファタール](stills/08-fatal.jpg)
-![world.execute(me);](stills/09-world-execute-me.jpg)
-
 ## 路
 
 1. 读词
